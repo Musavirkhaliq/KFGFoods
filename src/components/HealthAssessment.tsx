@@ -92,7 +92,7 @@ export default function HealthAssessment() {
           "Pure Medjool Date Laddoos",
           "High-Fibre Low-GI Bakery Staples",
         ],
-        image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=800&auto=format&fit=crop",
+        image: "/images/products/high-fibre-bakery-staples.jpg",
         planKey: "Diabetic Care Monthly Box",
       };
     }
@@ -110,7 +110,7 @@ export default function HealthAssessment() {
           "Roasted Channa & Date Energy Spheres",
           "Children's Healthy Snack Bites",
         ],
-        image: "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?q=80&w=800&auto=format&fit=crop",
+        image: "/images/products/millet-bakery-box.jpg",
         planKey: "Family Smart Bakery Box",
       };
     }
@@ -127,7 +127,7 @@ export default function HealthAssessment() {
         "Singhara Crisp Cookies",
         "Dry Fruit & Kashmiri Walnut Balls",
       ],
-      image: "https://images.unsplash.com/photo-1546833999-b9f581a1996d?q=80&w=800&auto=format&fit=crop",
+      image: "/images/products/singhara-cookies.jpg",
       planKey: "Millet & Nutri Starter Pack",
     };
   };

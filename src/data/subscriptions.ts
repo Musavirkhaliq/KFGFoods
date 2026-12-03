@@ -34,7 +34,7 @@ export const SUBSCRIPTION_PLANS: SubscriptionPlan[] = [
       "High Soluble Dietary Fibre",
       "Lab-Disclosed Formulation",
     ],
-    image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=800&auto=format&fit=crop",
+    image: "/images/products/oat-cookies-alt.jpg",
   },
   {
     id: "family-smart-bakery-box",
@@ -58,7 +58,7 @@ export const SUBSCRIPTION_PLANS: SubscriptionPlan[] = [
       "Naturally Sweetened with Dates",
       "Kid-Friendly Textures",
     ],
-    image: "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?q=80&w=800&auto=format&fit=crop",
+    image: "/images/products/millet-cookies-alt.jpg",
   },
   {
     id: "complete-millet-nutri-combo",
@@ -82,6 +82,6 @@ export const SUBSCRIPTION_PLANS: SubscriptionPlan[] = [
       "Zero Preservatives or Fillers",
       "Fast 10-15 Min Cooking",
     ],
-    image: "https://images.unsplash.com/photo-1546833999-b9f581a1996d?q=80&w=800&auto=format&fit=crop",
+    image: "/images/products/millet-khichdi-premix.jpg",
   },
 ];

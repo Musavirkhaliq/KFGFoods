@@ -274,7 +274,7 @@ const jsonLd = {
           "@type": "Product",
           position: 1,
           name: "FreshBic Water Chestnut (Singhara) Cookies",
-          image: "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?q=80&w=800&auto=format&fit=crop",
+          image: "https://kfgfoods.com/images/products/singhara-cookies.jpg",
           description: "100% Maida-free artisanal crisp cookies made with regional water chestnut flour and natural sweetener alternatives.",
           brand: { "@type": "Brand", name: "FreshBic" },
           offers: {
@@ -294,7 +294,7 @@ const jsonLd = {
           "@type": "Product",
           position: 2,
           name: "FreshBic Multi-Grain Millet Cookies",
-          image: "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?q=80&w=800&auto=format&fit=crop",
+          image: "https://kfgfoods.com/images/products/millet-cookies.jpg",
           description: "Slow-baked golden cookies combining foxtail, finger, and pearl millets for a nutty crunch and balanced glycemic release.",
           brand: { "@type": "Brand", name: "FreshBic" },
           offers: {
@@ -314,7 +314,7 @@ const jsonLd = {
           "@type": "Product",
           position: 3,
           name: "FreshBic Heart-Healthy Oat Cookies",
-          image: "https://images.unsplash.com/photo-1486427944299-d1955d23e34d?q=80&w=800&auto=format&fit=crop",
+          image: "https://kfgfoods.com/images/products/oat-cookies.jpg",
           description: "Rolled oat cookies packed with soluble beta-glucan fibre, cinnamon undertones, and zero hydrogenated trans-fats.",
           brand: { "@type": "Brand", name: "FreshBic" },
           offers: {
@@ -334,7 +334,7 @@ const jsonLd = {
           "@type": "Product",
           position: 4,
           name: "FreshBic Pure Dates & Kashmiri Walnut Energy Balls",
-          image: "https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?q=80&w=800&auto=format&fit=crop",
+          image: "https://kfgfoods.com/images/products/pure-dates-laddoo.jpg",
           description: "Cold-pressed energy bites blending roasted channa, Kashmiri walnuts, and premium Medjool date puree with zero added sucrose.",
           brand: { "@type": "Brand", name: "FreshBic" },
           offers: {
@@ -354,7 +354,7 @@ const jsonLd = {
           "@type": "Product",
           position: 5,
           name: "FreshBic 15-Minute Millet Khichdi Breakfast Premix",
-          image: "https://images.unsplash.com/photo-1546833999-b9f581a1996d?q=80&w=800&auto=format&fit=crop",
+          image: "https://kfgfoods.com/images/products/millet-khichdi-premix.jpg",
           description: "Functional slow-release ancient millet meal premix infused with Kashmiri saffron and native digestive spices.",
           brand: { "@type": "Brand", name: "FreshBic" },
           offers: {
